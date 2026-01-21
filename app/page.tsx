@@ -1,9 +1,4 @@
 
-
-
-
-
-
 "use client"
 
 import { onAuthStateChanged } from "firebase/auth"

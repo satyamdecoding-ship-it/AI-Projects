@@ -1,1 +1,1 @@
-"# Smart Todo" 
+"# Smart Todo App" 
