@@ -90,13 +90,23 @@
 
 
 "use client"
-
+import { signInAnonymously } from "firebase/auth"
 import { GoogleAuthProvider, signInWithPopup } from "firebase/auth"
 import { useRouter } from "next/navigation"
 import { auth } from "../firebase/firebase"
 
 export default function Loginpage() {
   const router = useRouter()
+   
+  const guestloginfunction = async()=>{
+    try {
+      await signInAnonymously(auth)
+      router.push("/dashboard")
+    } catch (error) {
+      console.error("Guest login failed", error)
+    }
+  }
+
 
   const handleGoogleLogin = async () => {
     try {
@@ -125,6 +135,11 @@ export default function Loginpage() {
           />
           Continue with Google
         </button>
+        <button 
+        type="button"
+        onClick={guestloginfunction}
+        className="border px-4 py-2 rounded bg-gray-200 hover:bg-gray-300"
+        >Continue as Guest</button>
 
         <p className="terms">
           By continuing, you agree to our Terms & Privacy Policy
