@@ -61,7 +61,7 @@ export default function Home() {
       <style jsx>{`
         .container {
           min-height: 100vh;
-          background: linear-gradient(135deg, #0f172a, #1e293b);
+          background: #0d1117;
           color: #ffffff;
           padding: 40px 20px;
           font-family: Arial, sans-serif;
@@ -93,7 +93,7 @@ export default function Home() {
         .stepsContainer {
           max-width: 900px;
           margin: 0 auto;
-          background-color: #020617;
+          background-color:#161b22;
           border-radius: 16px;
           padding: 30px;
           box-shadow: 0 20px 40px rgba(0,0,0,0.4);
@@ -116,7 +116,7 @@ export default function Home() {
           min-width: 36px;
           height: 36px;
           border-radius: 50%;
-          background-color: #6366f1;
+          background-color: #3b82f6 ;
           display: flex;
           align-items: center;
           justify-content: center;
